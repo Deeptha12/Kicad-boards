@@ -3806,6 +3806,12 @@
 		(uuid "bfd8d504-7c2b-4d14-abc7-109fe8e003ec")
 	)
 	(junction
+		(at 50.8 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c3552585-4d52-4f9d-ab03-47bf72f9a0d2")
+	)
+	(junction
 		(at 208.28 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4769,7 +4775,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 110.49) (xy 48.26 110.49)
+			(xy 54.61 110.49) (xy 50.8 110.49)
 		)
 		(stroke
 			(width 0)
@@ -4906,16 +4912,6 @@
 			(type default)
 		)
 		(uuid "56cd0368-9c76-48e8-b0a8-3023ae34e9bf")
-	)
-	(wire
-		(pts
-			(xy 204.47 78.74) (xy 198.12 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b4f93a6-0ac6-4411-b98f-c7f6c615a38c")
 	)
 	(wire
 		(pts
@@ -5426,6 +5422,16 @@
 			(type default)
 		)
 		(uuid "9e5978bc-8c96-4a5b-b0cb-b4429f97b164")
+	)
+	(wire
+		(pts
+			(xy 198.12 78.74) (xy 204.47 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a044ea89-0ddb-40c3-a7e7-3a076b096dc0")
 	)
 	(wire
 		(pts
@@ -6089,6 +6095,26 @@
 	)
 	(wire
 		(pts
+			(xy 194.31 74.93) (xy 204.47 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ede4f8df-5bf6-4c8a-9ff3-d464203a40d0")
+	)
+	(wire
+		(pts
+			(xy 50.8 110.49) (xy 48.26 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee2fdea1-4a0e-4df9-b6f0-90dd44431a16")
+	)
+	(wire
+		(pts
 			(xy 78.74 95.25) (xy 78.74 104.14)
 		)
 		(stroke
@@ -6116,6 +6142,16 @@
 			(type default)
 		)
 		(uuid "f3fc841d-ffbd-43fb-bfb0-5d8253650fd7")
+	)
+	(wire
+		(pts
+			(xy 204.47 74.93) (xy 204.47 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f542ae1d-7e7b-4b83-9cc4-fa349bdda808")
 	)
 	(wire
 		(pts
@@ -6596,6 +6632,17 @@
 			(justify right bottom)
 		)
 		(uuid "787064dd-58a2-4de2-bb00-bd7ac5ecf5a2")
+	)
+	(label "+3V3_TCS"
+		(at 194.31 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "792cc6f1-d058-4b8c-b3c5-b7d128f73a58")
 	)
 	(label "MOSI0"
 		(at 170.18 24.13 180)
@@ -8488,7 +8535,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "42e0a65e-c7a9-498a-b7e8-4d6b70fda98f")
 		(property "Reference" "#FLG08"
 			(at 48.26 103.505 0)
@@ -8500,7 +8546,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 48.26 106.68 0)
+			(at 48.26 92.456 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10171,7 +10217,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 195.58 75.184 0)
+			(at 195.072 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10748,7 +10794,7 @@
 		(dnp no)
 		(uuid "acdde250-8232-40c0-9b02-5bbee29f2ce4")
 		(property "Reference" "R8"
-			(at 203.2 81.2799 0)
+			(at 203.2 82.55 0)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -10757,7 +10803,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 203.2 83.8199 0)
+			(at 203.962 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12854,6 +12900,71 @@
 			(project "MGS2401-B144x-x_Breakout-Board-v1.0_RFID_RTC"
 				(path "/5e9fd08c-3fc0-4e51-8ef0-9296fd286f1d"
 					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 50.8 110.49 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f61d7f78-50cd-4c8c-a9b4-3809b2e0abb5")
+		(property "Reference" "#PWR023"
+			(at 50.8 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "3V3_RTC"
+			(at 50.8 106.426 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 50.8 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "37781ecc-4534-4f41-a000-4955209a8aeb")
+		)
+		(instances
+			(project "MGS2401-B144x-x_Breakout-Board-v1.0_RFID_RTC"
+				(path "/5e9fd08c-3fc0-4e51-8ef0-9296fd286f1d"
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
